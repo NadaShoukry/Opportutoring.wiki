@@ -1,1 +1,1 @@
-Mockups:![Mockup](https://i.imgur.com/NShGvQO.jpg)
+![Mockup](https://i.imgur.com/NShGvQO.jpg)
